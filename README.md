@@ -1,4 +1,4 @@
-# Training Institute Management System — Workshop 2
+# Training Institute Management System — Workshop 4
 Laravel 12 MVC and DRY refactor: resource routes, reusable Blade components, shared forms, student/course CRUD.
 
 ## Local setup
@@ -13,3 +13,7 @@ php artisan serve
 ```
 Open http://127.0.0.1:8000. SQLite is the default; for MySQL create an empty database in DBeaver and set DB_CONNECTION=mysql, DB_HOST, DB_PORT, DB_DATABASE, DB_USERNAME and DB_PASSWORD in .env. For Windows PowerShell use Copy-Item .env.example .env and New-Item database/database.sqlite -ItemType File.
 Run `php artisan test` for automated checks.
+
+## Authentication
+Run `php artisan db:seed` after migration. Local demonstration admin: admin@example.com / Admin@123. Do not deploy demo credentials. Regular users register themselves and may manage only their own courses; students are shared.
+If upgrading from Workshop 2, use a fresh database or back up and remove existing unowned courses as required by the brief.
