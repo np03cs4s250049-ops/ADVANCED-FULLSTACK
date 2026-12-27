@@ -100,7 +100,7 @@ php artisan test
 Automated tests use a separate in-memory SQLite database. Main includes the Workshop4/5 tests; the Workshop2/3 branches contain their dedicated tests.
 
 ## Workshop 8
-Open `workshop8/prototype.html` directly in a browser. See `workshop8/README.md` for the two workflows and instructions for generating actual editable Figma screens from the included development plugin source. A shareable Figma link must be created in your Figma account.
+Open `workshop8/prototype.html` directly in a browser. See `workshop8/README.md` for the two workflows and instructions for generating actual editable Figma screens from the included development plugin source. The final editable Figma design and tested prototype are available [here](https://www.figma.com/design/WuRu0spIrNW3No8Gsc6Qoc/Workshop-8-%E2%80%94-Training-Institute-Mobile-UI?node-id=0-1&p=f&t=I3flziYlB4XxYXyA-0). Anyone with the link can view.
 
 ## Troubleshooting
 - `vendor/autoload.php not found`: run `composer install`.
@@ -111,4 +111,4 @@ Open `workshop8/prototype.html` directly in a browser. See `workshop8/README.md`
 - For local development styling updates, start `npm run dev` in another terminal.
 
 ## Submission files
-Open the [submission-reports](submission-reports/) folder for Word reports for each workshop, including genuine browser screenshots and API verification. Original screenshots and automated test logs are in [evidence](submission-reports/evidence/). Workshop 8 still requires generating the Figma file in your account and providing its share link.
+Open the [submission-reports](submission-reports/) folder for Word reports for each workshop, including genuine browser screenshots and API verification. Original screenshots and automated test logs are in [evidence](submission-reports/evidence/). Workshop 8 includes the final Figma design and verified click-through workflows.

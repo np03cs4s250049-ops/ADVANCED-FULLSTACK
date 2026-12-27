@@ -15,7 +15,11 @@ The interactive browser preview is in `prototype.html`. Search and filter and fo
 1. Home → Courses → search "Laravel" → filter Easy / sort name → open Laravel Essentials → Details.
 2. Home → Add course → submit blank → validation → enter name, duration, fee, select level → save → confirmation.
 
-## Generate editable Figma design
+## Final Figma design and tested prototype
+
+[Workshop 8 — Training Institute Mobile UI](https://www.figma.com/design/WuRu0spIrNW3No8Gsc6Qoc/Workshop-8-%E2%80%94-Training-Institute-Mobile-UI?node-id=0-1&p=f&t=I3flziYlB4XxYXyA-0) — anyone with the link can view. The native Figma file includes 11 editable mobile frames, reusable components, HCI analysis and flow notes. Both workflows were checked in Figma Present mode: course search, filtering, and opening details; and empty-form validation, preset corrections, successful submission and return to a catalogue showing the new course. Preset search and form states simulate user input rather than accepting arbitrary typing.
+
+## Optional: regenerate editable Figma design
 A Figma development plugin source is included at `figma-code.js`. Use Figma Desktop:
 1. Create a blank Design file.
 2. Open Plugins → Development → New plugin; choose a simple Figma Design plugin (no UI) and save the generated manifest in a new local folder.
@@ -23,4 +27,4 @@ A Figma development plugin source is included at `figma-code.js`. Use Figma Desk
 4. Run Plugins → Development → the new plugin. It creates editable frames, text, reusable button components, and click-through prototype links; start Present on the Home frame.
 5. Verify the two workflows in Present mode, use Share → Anyone with the link / Can view, then copy the Figma design link for MST.
 
-The browser prototype uses real input fields. The Figma prototype uses predetermined example states rather than actual data entry; tap the first field in the error frame to simulate correcting the form. Sorting/filtering are example-state transitions. The share link must be created in your own Figma account; no Figma file has been published from this environment.
+The browser prototype uses real input fields. The Figma prototype uses predetermined example states rather than actual data entry; tap the first field in the error frame to simulate correcting the form. Sorting/filtering are example-state transitions. The final design is already shared above; the generator remains an optional backup.
