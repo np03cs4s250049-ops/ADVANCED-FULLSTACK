@@ -1,5 +1,7 @@
 <x-layouts.app title="Courses">
     <div class="page-heading"><div><h1>Courses</h1><p>Manage courses and keep records up to date.</p></div><a class="btn" href="{{ route('courses.create') }}">Add Course</a></div>
+    <div class="field"><label for="course-search">Search courses</label><input type="search" id="course-search" placeholder="Search by name" maxlength="255"></div>
+    <p id="course-status" role="status" aria-live="polite"></p>
     <div class="panel table-scroll"><table>
         <thead><tr><th scope="col">ID</th><th scope="col">Name</th><th scope="col">Duration</th><th scope="col">Fee</th><th scope="col">Difficulty</th><th scope="col">Actions</th></tr></thead>
         <tbody id="course-results">
@@ -10,4 +12,8 @@
             @endforelse
         </tbody>
     </table></div>
+    @push('scripts')
+    <script src="{{ asset('js/records.js') }}"></script>
+    <script>setupRecords({type: 'course', endpoint: @json(route('courses.search')), base: @json(route('courses.index'))});</script>
+    @endpush
 </x-layouts.app>

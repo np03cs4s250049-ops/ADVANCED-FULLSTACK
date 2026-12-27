@@ -1,4 +1,4 @@
-# Training Institute Management System — Workshop 4
+# Training Institute Management System — Workshop 5
 Laravel 12 MVC and DRY refactor: resource routes, reusable Blade components, shared forms, student/course CRUD.
 
 ## Local setup
@@ -17,3 +17,6 @@ Run `php artisan test` for automated checks.
 ## Authentication
 Run `php artisan db:seed` after migration. Local demonstration admin: admin@example.com / Admin@123. Do not deploy demo credentials. Regular users register themselves and may manage only their own courses; students are shared.
 If upgrading from Workshop 2, use a fresh database or back up and remove existing unowned courses as required by the brief.
+
+## Search and pagination
+Course search is owner-scoped and uses debounced Fetch. Student records load dynamically, ten per page. Previous/Next and no-results states are provided.

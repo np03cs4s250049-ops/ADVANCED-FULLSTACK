@@ -11,6 +11,15 @@ class CourseController extends Controller
     {
         return view('courses.list', ['courses' => $this->visibleCourses($request)->latest('id')->get()]);
     }
+    public function search(Request $request)
+    {
+        $validated = $request->validate(['search' => 'nullable|string|max:255']);
+        $term = trim($validated['search'] ?? '');
+        $courses = $this->visibleCourses($request)
+            ->when($term !== '', fn ($query) => $query->where('name', 'like', '%'.$term.'%'))
+            ->latest('id')->get();
+        return response()->json($courses);
+    }
     public function create()
     {
         return view('courses.create', ['course' => new Course()]);

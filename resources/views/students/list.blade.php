@@ -1,13 +1,18 @@
 <x-layouts.app title="Students">
     <div class="page-heading"><div><h1>Students</h1><p>Manage students and keep records up to date.</p></div><a class="btn" href="{{ route('students.create') }}">Add Student</a></div>
+    <div class="field"><label for="student-search">Search students</label><input type="search" id="student-search" placeholder="Search by name or email" maxlength="255"></div>
+    <p id="student-status" role="status" aria-live="polite"></p>
     <div class="panel table-scroll"><table>
         <thead><tr><th scope="col">ID</th><th scope="col">Name</th><th scope="col">Email</th><th scope="col">Phone</th><th scope="col">Actions</th></tr></thead>
-        <tbody id="student-results">
-            @forelse($students as $student)
-                <tr><td>{{ $student->id }}</td><td>{{ $student->name }}</td><td>{{ $student->email }}</td><td>{{ $student->phone }}</td><td class="actions"><a href="{{ route('students.show', $student) }}">View</a> <a href="{{ route('students.edit', $student) }}">Edit</a> <x-delete-form :action="route('students.destroy', $student)" /></td></tr>
-            @empty
-                <tr><td colspan="5">No students found.</td></tr>
-            @endforelse
-        </tbody>
+        <tbody id="student-table-body"></tbody>
     </table></div>
+    <div id="student-pagination" class="actions pagination">
+        <button class="btn secondary" type="button" id="student-previous" disabled>Previous</button>
+        <span id="student-page">Page 1</span>
+        <button class="btn secondary" type="button" id="student-next" disabled>Next</button>
+    </div>
+    @push('scripts')
+    <script src="{{ asset('js/records.js') }}"></script>
+    <script>setupRecords({type: 'student', endpoint: @json(route('students.data')), base: @json(route('students.index'))});</script>
+    @endpush
 </x-layouts.app>
