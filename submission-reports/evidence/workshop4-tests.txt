@@ -1,0 +1,14 @@
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true is true
+
+   PASS  Tests\Feature\AuthWorkshopTest
+  ✓ registration login logout and password security                      0.39s  
+  ✓ ownership and admin access                                           0.06s  
+
+   PASS  Tests\Feature\ExampleTest
+  ✓ the application returns a successful response                        0.01s  
+
+  Tests:    4 passed (54 assertions)
+  Duration: 0.49s
+

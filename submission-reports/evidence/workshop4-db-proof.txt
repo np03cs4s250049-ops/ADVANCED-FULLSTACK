@@ -1,0 +1,8 @@
+User: owner4@example.com
+Role: user
+Password stored as bcrypt: YES
+Password verifies: YES
+Owner id: 2
+Course: Owner A Course
+Course user_id: 2
+Ownership matches: YES

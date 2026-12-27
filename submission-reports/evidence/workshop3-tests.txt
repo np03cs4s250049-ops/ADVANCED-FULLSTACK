@@ -1,0 +1,13 @@
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true is true
+
+   PASS  Tests\Feature\ApiCrudTest
+  ✓ student and course api crud                                          0.16s  
+
+   PASS  Tests\Feature\ExampleTest
+  ✓ the application returns a successful response                        0.02s  
+
+  Tests:    3 passed (32 assertions)
+  Duration: 0.21s
+

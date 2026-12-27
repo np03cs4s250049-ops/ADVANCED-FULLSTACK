@@ -1,0 +1,14 @@
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true is true
+
+   PASS  Tests\Feature\ExampleTest
+  ✓ the application returns a successful response                        0.10s  
+
+   PASS  Tests\Feature\WebCrudTest
+  ✓ student crud validation and missing record                           0.08s  
+  ✓ course crud and validation                                           0.02s  
+
+  Tests:    4 passed (39 assertions)
+  Duration: 0.23s
+

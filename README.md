@@ -109,3 +109,6 @@ Open `workshop8/prototype.html` directly in a browser. See `workshop8/README.md`
 - `Vite manifest not found`: run `npm install`, then `npm run build`.
 - Port already used: run `php artisan serve --port=8001` and open the printed URL.
 - For local development styling updates, start `npm run dev` in another terminal.
+
+## Submission files
+Open the [submission-reports](submission-reports/) folder for Word reports for each workshop, including genuine browser screenshots and API verification. Original screenshots and automated test logs are in [evidence](submission-reports/evidence/). Workshop 8 still requires generating the Figma file in your account and providing its share link.
