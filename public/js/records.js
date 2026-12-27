@@ -16,26 +16,26 @@ function setupRecords({type, endpoint, base}) {
         return item;
     };
     function message(text) {
-        const row = element('tr'), cell = element('td', text);
+        const row = element('tr'), cell = element('td', text, 'px-4 py-5 text-slate-500');
         cell.colSpan = columns;
         row.append(cell); body.replaceChildren(row);
     }
     function buildTableRow(record) {
-        const row = element('tr');
+        const row = element('tr','','border-b border-slate-100 hover:bg-slate-50');
         const values = student ? [record.id,record.name,record.email,record.phone] :
             [record.id,record.name,record.duration,'Rs. '+Number(record.fee).toFixed(2),record.difficulty];
-        values.forEach(value => row.append(element('td', value)));
-        const actions = element('td', '', 'actions');
+        values.forEach(value => row.append(element('td', value, 'whitespace-nowrap px-4 py-3')));
+        const actions = element('td', '', 'whitespace-nowrap px-4 py-3 space-x-2');
         const url = base + '/' + encodeURIComponent(record.id);
         for (const [label, path] of [['View',url],['Edit',url+'/edit']]) {
-            const link = element('a',label); link.href = path; actions.append(link);
+            const link = element('a',label,'font-medium text-blue-700 hover:underline'); link.href = path; actions.append(link);
         }
-        const form=element('form','','inline-form'); form.method='POST'; form.action=url;
+        const form=element('form','','inline-flex'); form.method='POST'; form.action=url;
         form.addEventListener('submit', e => { if (!confirm('Delete this record?')) e.preventDefault(); });
         for (const [name,value] of [['_token',document.querySelector('meta[name="csrf-token"]').content],['_method','DELETE']]) {
             const field=element('input'); field.type='hidden'; field.name=name; field.value=value; form.append(field);
         }
-        const button=element('button','Delete','btn danger');button.type='submit';form.append(button);
+        const button=element('button','Delete','inline-flex min-h-9 items-center justify-center rounded-md bg-red-50 px-3 py-2 text-sm font-semibold text-red-700 cursor-pointer hover:bg-red-100');button.type='submit';form.append(button);
         actions.append(form); row.append(actions); return row;
     }
     function updatePagination() {
